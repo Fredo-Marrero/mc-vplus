@@ -405,11 +405,6 @@ hash = "c123297570eb3ef669a21029a8af6b1aeccdccd52dea46b40f47cd2f4137c5b5"
 metafile = true
 
 [[files]]
-file = "mods/taleks-better-landscape.pw.toml"
-hash = "7cdfb6258d62e0639cb899e9821705ee920c1fce1d0c97574020bdb4f8f7b29e"
-metafile = true
-
-[[files]]
 file = "mods/tcdcommons.pw.toml"
 hash = "afac87266f4867ad3ecd4032bfc34179759abaa378a04a3c8c8190949af5f8c1"
 metafile = true
