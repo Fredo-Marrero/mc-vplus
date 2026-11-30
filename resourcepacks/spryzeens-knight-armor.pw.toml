@@ -1,0 +1,18 @@
+name = "Spryzeen's Knight Armor"
+filename = "!§bKnightArmor.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EwJHG2NA/versions/VZs5wyOV/%21%C2%A7bKnightArmor.zip"
+hash-format = "sha512"
+hash = "5c66ef86af6032dba0a740acd8023532217926536da39fa3247bc70e8be780673fba5ce0acc001658b06462690a6ba80dde88479966c458994a1dd871e8abd8c"
+
+[update]
+[update.modrinth]
+mod-id = "EwJHG2NA"
+version = "VZs5wyOV"
+
+[option]
+optional = true
+default = true
+description = "Resource pack from the mc-vplus look. Untick to skip it."

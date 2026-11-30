@@ -1,0 +1,13 @@
+name = "Light Overlay"
+filename = "light-overlay-2.14.0+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8qVa1XCN/versions/wekn1ZKR/light-overlay-2.14.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "03948646644c6f0858993b4aaccd97110048877bd17892d42487a0bd8de04d7748ffbbed4e477e00c96aaa156b440bd6eec26060cb3145d3c6cc6846d4d64751"
+
+[update]
+[update.modrinth]
+mod-id = "8qVa1XCN"
+version = "wekn1ZKR"

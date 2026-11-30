@@ -1,0 +1,18 @@
+name = "Visual 3D Mace"
+filename = "Visual Mace v1.5.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bd9QkNJl/versions/5pMYEuK9/Visual%20Mace%20v1.5.zip"
+hash-format = "sha512"
+hash = "8637cd7d7ecb00cdd35e7ad05d9dfeb65d81d8ad85180f02cba1714b31a8524f7096df5c63eb59ce0bf2a9ba9858f9b748d426ed2dd15475b24c2e8e79ce0485"
+
+[update]
+[update.modrinth]
+mod-id = "bd9QkNJl"
+version = "5pMYEuK9"
+
+[option]
+optional = true
+default = true
+description = "Resource pack from the mc-vplus look. Untick to skip it."

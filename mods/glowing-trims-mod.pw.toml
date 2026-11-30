@@ -1,0 +1,13 @@
+name = "Glowing Trims Mod"
+filename = "glowing_trims-1.1.26.3.x.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/V1c2WNSt/versions/Vg7gL2OC/glowing_trims-1.1.26.3.x.jar"
+hash-format = "sha512"
+hash = "5d43ff3284050032359d96cc8a70b8c4a20979b2ce22a8978ab4eeda40ce9e48157df5e43dfab6808b31cf61925316edcbb2c8c3cde1b2246604469ad1b16958"
+
+[update]
+[update.modrinth]
+mod-id = "V1c2WNSt"
+version = "Vg7gL2OC"

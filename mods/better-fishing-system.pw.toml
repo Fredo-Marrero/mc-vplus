@@ -1,0 +1,13 @@
+name = "Better Fishing"
+filename = "better_fishing-1.1-fabric-26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Xn1YuVMr/versions/WOyfXj9F/better_fishing-1.1-fabric-26.3.jar"
+hash-format = "sha512"
+hash = "c525f4bb3417f41afb63c95fa7143b15b792a3ad1688c944aa340288c539eeff751be463f441ac4223334c88a16cb9485bd9dbedea181e7547bdb0eb88a6c29b"
+
+[update]
+[update.modrinth]
+mod-id = "Xn1YuVMr"
+version = "WOyfXj9F"

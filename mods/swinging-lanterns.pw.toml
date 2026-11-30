@@ -1,0 +1,13 @@
+name = "Swinging Lanterns"
+filename = "swinginglanterns-fabric-26.3-2.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3IOcW74j/versions/bvR9oA3D/swinginglanterns-fabric-26.3-2.1.1.jar"
+hash-format = "sha512"
+hash = "1f26f3de64a3957c9b7e4850c509047b8a0b40f37da8347de8f0404d2264dfd9c168c43bd66dd168f069b192511954570640e1984b068a7566e687d3f499dfcf"
+
+[update]
+[update.modrinth]
+mod-id = "3IOcW74j"
+version = "bvR9oA3D"

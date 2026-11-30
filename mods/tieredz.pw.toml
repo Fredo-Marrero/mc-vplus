@@ -1,0 +1,13 @@
+name = "TieredZ"
+filename = "tiered-fabric-1.4.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z6sMEexp/versions/TYKmRz1f/tiered-fabric-1.4.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "e0ff5aab87aa09c60372dd36af22ef9e5885b83c40476e8c3f772a13d08abef73c1497cd860097ecadbabee7c3159737eded9a262ca9e07604ef1ce2040f50d2"
+
+[update]
+[update.modrinth]
+mod-id = "z6sMEexp"
+version = "TYKmRz1f"

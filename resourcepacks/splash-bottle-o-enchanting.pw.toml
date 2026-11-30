@@ -1,0 +1,18 @@
+name = "Splash Bottle o' Enchanting"
+filename = "splash bottle of enchanting-97-1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nsObL4oX/versions/OtqVPba8/splash%20bottle%20of%20enchanting-97-1.zip"
+hash-format = "sha512"
+hash = "89f2d0c5c29db0628f46ca894cd5e7f2e9ca88711c097d7b7ddcc4d25235ee53eb8b3a711cc134d41ee3cb5fcc067b808100b7281687c174dcf978ff5b3004b8"
+
+[update]
+[update.modrinth]
+mod-id = "nsObL4oX"
+version = "OtqVPba8"
+
+[option]
+optional = true
+default = true
+description = "Resource pack from the mc-vplus look. Untick to skip it."

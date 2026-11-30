@@ -1,0 +1,13 @@
+name = "Wandering Trader May Leave"
+filename = "wanderingtradermayleave-26.3.0-2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kj7dPTJo/versions/3UKjpyQJ/wanderingtradermayleave-26.3.0-2.0.jar"
+hash-format = "sha512"
+hash = "57fa8178b6a3d635da86ea98255e7b013fa62e10489b30945ef83a8777c686934d3264a04af9a4b9be5451a78b3a5f2d40fdc4aa007bec842908838d9170dbb9"
+
+[update]
+[update.modrinth]
+mod-id = "kj7dPTJo"
+version = "3UKjpyQJ"

@@ -1,0 +1,13 @@
+name = "Underlay"
+filename = "underlay-1.0.5-hotfix.1-fabric-mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iltKD9qU/versions/cgd6spwv/underlay-1.0.5-hotfix.1-fabric-mc26.3.jar"
+hash-format = "sha512"
+hash = "558e1791d31b33bdacdb0275b094203654a52ee52d452bb9b22781bce2674d1387c9ffa3cedcf2d145876f7301066418187b216db048047522304e830609b78b"
+
+[update]
+[update.modrinth]
+mod-id = "iltKD9qU"
+version = "cgd6spwv"

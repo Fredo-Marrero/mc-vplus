@@ -1,0 +1,13 @@
+name = "Immersive Portals Reborn - Unofficial Fork"
+filename = "immersive-portals-reborn-fabric-7.0.18.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "475db92ce9ff337fab2e991f0f2be14cc2de1e2f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9542296
+project-id = 1721833

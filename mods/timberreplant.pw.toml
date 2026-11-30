@@ -1,0 +1,13 @@
+name = "TimberReplant"
+filename = "TimberReplant-5.1.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/nd3r1Uep/versions/MA4td645/TimberReplant-5.1.0.jar"
+hash-format = "sha512"
+hash = "875c0ceb1ae67ca4f890fd36ccae8f7017846587932bfa4004c346a93c1c567366a0290b75d176618c013315150102e6ad4efbec7c7b9debae613275fceb44ea"
+
+[update]
+[update.modrinth]
+mod-id = "nd3r1Uep"
+version = "MA4td645"
