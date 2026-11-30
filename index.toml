@@ -555,11 +555,6 @@ hash = "f78da238040e66009e42a58aba67329b9474d284a4cc185d84574a8423e712b5"
 metafile = true
 
 [[files]]
-file = "shaderpacks/mellow.pw.toml"
-hash = "3c14a9cc43d2dd5afce0c875c9af128523dd7f2ae5f66942b9497d4d3a059bcb"
-metafile = true
-
-[[files]]
 file = "shaderpacks/rethinking-voxels.pw.toml"
 hash = "d555354792ecfb12932bc3f526193b94e807e1e159476415a075b4d77e0f9918"
 metafile = true
@@ -567,9 +562,4 @@ metafile = true
 [[files]]
 file = "shaderpacks/solas-shader.pw.toml"
 hash = "4005796222809989e21fe9c6bc4a5269bb3da4f0c7af1f5efe3633c4bdb9e04c"
-metafile = true
-
-[[files]]
-file = "shaderpacks/visual-vibrance.pw.toml"
-hash = "37aa38d7324deb46e3cf5cac83acbbbface7105c8dfd375843eaf26ccf3ff80d"
 metafile = true
