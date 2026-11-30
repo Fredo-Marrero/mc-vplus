@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/baguettelib.pw.toml"
-hash = "44a89f06d6e93e28c107d59c5c7f12d7215ca683eb3b767bc218e5485d98b6a3"
+hash = "ab29e217ad18a1d51d58898ed8c8a915097c4a411dd19c58d11c0214b008dc1f"
 metafile = true
 
 [[files]]
@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/clientsort.pw.toml"
-hash = "9eaccd646891bab56c425ac4aa14c5a662da64e2239e1616db833a98e2298326"
+hash = "877a6ac3dfa548987b5236fb41eb2a11d033ff4ca7696f3477665f91b64b1a25"
 metafile = true
 
 [[files]]
@@ -245,6 +245,11 @@ hash = "1bcd8fa2d0c2c3390361736420236c2a5331002ae36bb5cba5a062b8708b5ee9"
 metafile = true
 
 [[files]]
+file = "mods/libjf.pw.toml"
+hash = "6238033e57b20687f0f03f5ad21517fcfeeb97e5523c0f24eb18b4793f6d4e38"
+metafile = true
+
+[[files]]
 file = "mods/libz.pw.toml"
 hash = "f7d9235b04ce3f8b190f88d0f7febb2fd8a99194a2441941e1ca937327a445a9"
 metafile = true
@@ -330,6 +335,11 @@ hash = "7f57f5ead8ad1add28a19f0cbdbdbede14a10e74a6b3e9d8bbd702ae639b9c31"
 metafile = true
 
 [[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "aa73c5c61a2e26d7c8aeafca23504f4e34e9d34238fffe4613b6f314dfd35776"
+metafile = true
+
+[[files]]
 file = "mods/polytone.pw.toml"
 hash = "6a22aac749441175238ea75ad65263bbf9d261aef6e3a2083573811cf04239a6"
 metafile = true
@@ -351,7 +361,7 @@ metafile = true
 
 [[files]]
 file = "mods/respackopts.pw.toml"
-hash = "d2f02f516aad0084512313411eec04cecc9d6114ffeb394e254beb55b3f15e17"
+hash = "87d7d9b3c21d99ef786912f6cfb64292fd787e3a541211190be7719560ebc948"
 metafile = true
 
 [[files]]

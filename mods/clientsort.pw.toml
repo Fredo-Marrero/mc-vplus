@@ -1,6 +1,6 @@
 name = "Client Sort"
 filename = "clientsort-fabric-3.104.1+26.3.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/K0AkAin6/versions/UWMryUad/clientsort-fabric-3.104.1%2B26.3.jar"
