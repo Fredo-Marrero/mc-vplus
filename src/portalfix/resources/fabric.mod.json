@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "mcvplus_portalfix",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "mc-vplus Portal Fix",
-  "description": "Stops the client crash (StackOverflowError) when Immersive Portals Reborn loads a portal's far side while TCDCommons is installed.",
+  "description": "Fixes two Immersive Portals Reborn client crashes: the StackOverflowError loop with TCDCommons, and the first-frame \"Basic projection matrix is not available\" crash with Iris shaders.",
   "authors": ["Fredo-Marrero"],
   "contact": { "sources": "https://github.com/Fredo-Marrero/mc-vplus/tree/main/src/portalfix" },
   "environment": "client",

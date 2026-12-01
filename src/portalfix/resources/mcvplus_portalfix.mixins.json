@@ -3,6 +3,6 @@
   "minVersion": "0.8",
   "package": "fredo.mcvplus.portalfix.mixin",
   "compatibilityLevel": "JAVA_25",
-  "client": ["ClientWorldLoaderMixin"],
+  "client": ["ClientWorldLoaderMixin", "PortalRendererMixin"],
   "injectors": { "defaultRequire": 0 }
 }

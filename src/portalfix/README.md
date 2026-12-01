@@ -12,6 +12,12 @@ run "inside" the world that isn't finished yet, which starts building it again.
 to switch into that same dimension run directly instead (vanilla behaviour).
 See `src/fredo/mcvplus/portalfix/mixin/ClientWorldLoaderMixin.java`.
 
+**Second fix (1.1.0):** with Iris shaders, joining (or the shader pipeline
+restarting) while a portal is in view crashed with "Basic projection matrix is
+not available": the portal renderer culls portals before that frame's
+projection matrix exists. Now portals are skipped for that one frame. See
+`PortalRendererMixin.java`.
+
 If Immersive Portals is missing or its methods change, the patch doesn't apply
 (non-required mixin) instead of crashing.
 
