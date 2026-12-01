@@ -285,6 +285,10 @@ hash = "0197ad3fc273b759a1ac033e437172d37b9b674a01a617ec7648c6f47200551e"
 metafile = true
 
 [[files]]
+file = "mods/mcvplus-portalfix-1.0.0.jar"
+hash = "59bf958de98d7306bbefd015190f996bb876256a101a8563ddd9907b78c9d89e"
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "b4eee8204d2dd73e626cec0c0687595ba40370ae95a40b56fc6874c951c05633"
 metafile = true

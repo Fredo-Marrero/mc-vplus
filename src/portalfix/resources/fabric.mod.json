@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "mcvplus_portalfix",
+  "version": "1.0.0",
+  "name": "mc-vplus Portal Fix",
+  "description": "Stops the client crash (StackOverflowError) when Immersive Portals Reborn loads a portal's far side while TCDCommons is installed.",
+  "authors": ["Fredo-Marrero"],
+  "contact": { "sources": "https://github.com/Fredo-Marrero/mc-vplus/tree/main/src/portalfix" },
+  "environment": "client",
+  "mixins": ["mcvplus_portalfix.mixins.json"],
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "26.3" },
+  "suggests": { "immersive_portals_reborn": "7.0.18", "tcdcommons": "5.9.1+fabric-26.3" }
+}
